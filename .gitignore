@@ -1,0 +1,17 @@
+# Environnement local / secrets
+.env
+.env.*
+config/config.local.php
+
+# Logs & sauvegardes
+*.log
+*.bak
+*.sql.bak
+/backups/
+
+# Éditeurs & système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
